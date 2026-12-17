@@ -36,7 +36,7 @@ AI-POWERED-SMART-EDUCATION-SYSTEM/
 ⚙️ Installation and Setup
 Step 1: Clone the Repository
 bash
-git clone https://github.com/YOUR-USERNAME/AI-POWERED-SMART-EDUCATION-SYSTEM.git
+git clone (https://github.com/VAISHNAVI992002/AI-POWERED-SMART-EDUCATION-SYSTEM.git)
 
 Step 2: Open the Project Folder
 bash
